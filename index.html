@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Pilot videolar: neredeyiz</title>
+<style>
+@font-face{font-family:News;src:url(fonts/newsreader-latin-standard-normal.woff2);font-weight:200 800}
+@font-face{font-family:News;src:url(fonts/newsreader-latin-ext-standard-normal.woff2);font-weight:200 800;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-wght-normal.woff2);font-weight:100 700}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-ext-wght-normal.woff2);font-weight:100 700;unicode-range:U+0100-02BA,U+1E00-1E9F}
+:root{--bg:#131a26;--up:#1b2433;--line:#34415a;--ink:#f1ece6;--mut:#aeb7c6;--lamp:#f3a865;--ok:#9fc7a8}
+*{box-sizing:border-box;margin:0}html{background:var(--bg);color:var(--ink);font:400 17px/1.55 Plex,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1000px;margin:auto;padding:36px 20px 80px}section{margin-top:68px}
+h1,h2{font-family:News,serif;font-weight:500;line-height:1.12;text-wrap:balance}h1{font-size:clamp(34px,8vw,56px);max-width:15ch}h2{font-size:clamp(27px,5vw,36px);margin-bottom:12px}
+h3{font-size:17px;font-weight:600}p{max-width:62ch;text-wrap:pretty}.m{color:var(--mut)}.lead{font-size:19px;margin-top:16px}
+ol.path{list-style:none;padding:0;margin-top:34px;display:grid;grid-template-columns:repeat(5,1fr)}
+.path li{position:relative;padding:26px 14px 0 0;font-size:15px;line-height:1.4;color:var(--mut)}
+.path li:before{content:"";position:absolute;top:5px;left:0;width:13px;height:13px;border-radius:50%;border:2px solid var(--line);background:var(--bg);z-index:1}
+.path li:after{content:"";position:absolute;top:11px;left:0;right:0;height:2px;background:var(--line)}.path li:last-child:after{display:none}
+.path b{display:block;color:var(--ink);font-weight:600}.path .d:before{background:var(--ok);border-color:var(--ok)}.path .d:after{background:var(--ok)}
+.path .n:before{background:var(--lamp);border-color:var(--lamp);box-shadow:0 0 0 5px #f3a86533}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;min-height:46px;padding:8px 16px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}button[aria-pressed=true]{background:var(--ink);color:#131a26;border-color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.play{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start;margin-top:8px}
+.ph{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#0b0f17}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}.ph .cap{position:absolute;left:18px;right:18px;top:15%;font-weight:650;font-size:22px;line-height:1.25;text-shadow:0 1px 12px #000,0 0 3px #000}
+.ph .tag{position:absolute;left:18px;right:18px;bottom:16px;font-size:14px;line-height:1.35;color:#fff;text-shadow:0 1px 6px #000,0 0 2px #000}
+.nav{display:flex;gap:8px;margin-top:10px}.nav button{flex:1}
+.ln{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:13px 12px;font-family:News,serif;font-size:19px;line-height:1.38}
+.ln[aria-current=true]{background:var(--up)}.ln small{display:block;font:400 14px/1.4 Plex,sans-serif;color:var(--mut);margin-top:5px}.ln small.c{color:var(--lamp)}
+.pics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}figure img{width:100%;display:block;border-radius:8px;aspect-ratio:9/16;object-fit:cover}figcaption{font-size:15px;line-height:1.4;margin-top:8px;color:var(--mut)}figcaption b{color:var(--ink);font-weight:600;display:block}
+table{border-collapse:collapse;width:100%;margin:20px 0 14px;max-width:760px}th,td{text-align:left;padding:12px 12px 12px 0;border-top:1px solid var(--line);vertical-align:top;font-weight:400}th{color:var(--mut);font-size:15px}td b{font-weight:600}
+.q{border-top:1px solid var(--line);padding:20px 0}.q p{margin-top:6px}
+ul{padding-left:20px;max-width:62ch}li+li{margin-top:7px}.path li+li{margin-top:0}
+@media(max-width:720px){ol.path{grid-template-columns:1fr}.path li{padding:0 0 20px 30px}.path li:after{top:8px;left:5px;right:auto;width:2px;height:100%}.path li:before{top:4px}.play{grid-template-columns:1fr;gap:20px}.ph{max-width:290px;width:100%;margin:auto}.pics{grid-template-columns:1fr 1fr}section{margin-top:54px}}
+</style></head><body><main>
+<h1>İki script hazır, 3D sahne çalıştı</h1>
+<p class="lead">Henüz video yok. Bu gece yatak odası sahnesini Mac'inde kurup birkaç kare render ettim. Oda, yorgan ve ışık inandırıcı. İnsan figürü değil.</p>
+<ol class="path"><li class="d"><b>Script</b>İki taraf da yazıldı, iki araştırma iddiası kaynağından kontrol edildi</li><li class="d"><b>3D deneme</b>Bir sahne, üç kamera açısı</li><li class="n"><b>Senin kararların</b>Üç tane, sayfanın sonunda</li><li><b>5 saniyelik parça</b>Hareket, ses ve ekran yazısı birlikte</li><li><b>İki pilot video</b>Yayından önce uzman onayı gerekiyor</li></ol>
+
+<section><h2>Scriptler</h2><p class="m">Bir satıra dokun, telefonda o anın ekran yazısını ve sahnesini gör. Kareler bugünkü denemeden, son görüntü değil.</p>
+<div class="row" id="who"><button data-w="w">Kadının gözünden</button><button data-w="m">Erkeğin gözünden</button></div>
+<div class="play"><div><div class="ph"><img id="im" alt=""><div class="cap" id="cap"></div><div class="tag" id="tag"></div></div><div class="nav"><button id="pv">Önceki</button><button id="nx">Sonraki</button></div></div>
+<div><h3>Açılış cümlesi</h3><p class="m">Üç seçenek var. İnceleme aralarındaki farkı ayırt edemedi, seçim zevk meselesi.</p><div class="row" id="hk"></div><div id="ls"></div></div></div>
+<p style="margin-top:22px"><b>Çıkardığım düzeltme:</b> iki videodaki gecenin birbirini tutması için erkeğin scriptine cümle eklemek istemiştim. Hesaplar ayrı olduğu için gerekmiyor, haklıydın.</p></section>
+
+<section><h2>3D denemeden çıkan</h2><p>Hikâyeyi yüz göstermeden, nesnelerle anlatmak mümkün: yorganın altındaki iki beden, aralarındaki boşluk, saat ve lamba.</p>
+<div class="pics"><figure><img src="img/wide.jpg" alt="Lamba ışığında yatak, yorganın altında iki beden"><figcaption><b>Geniş plan</b>İki kişi okunuyor, mekân inandırıcı.</figcaption></figure><figure><img src="img/clock.jpg" alt="Komodinde 11:00 gösteren saat"><figcaption><b>Saat</b>En güçlü kare. Açılış için uygun.</figcaption></figure><figure><img src="img/gap.jpg" alt="Yorganın ortasındaki çukur"><figcaption><b>Boşluk</b>Fikir doğru, kare zayıf. Işık ve açı yeniden kurulmalı.</figcaption></figure><figure><img src="img/fail-heads.jpg" alt="Başarısız insan başı denemesi"><figcaption><b>İnsan denemesi, olmadı</b>Elle kurulan kafalar karikatür gibi. İnsan için hazır model gerekir.</figcaption></figure></div></section>
+
+<section><h2>Masaüstü gerekiyor mu?</h2><p>5 saniyelik parça için hayır, Mac yetiyor. İki tam videoyu yüksek kalitede üretmek için evet, çok işe yarar.</p>
+<table><tr><th>Mac'te ölçülen</th><th>Hızlı kalite</th><th>Yüksek kalite</th></tr><tr><td>Tek kare</td><td>yaklaşık 5 sn</td><td>31–42 sn</td></tr><tr><td>5 saniyelik parça, 150 kare</td><td>yaklaşık 12 dk</td><td>1,3–1,8 saat</td></tr><tr><td>42 saniyelik video, 1.260 kare</td><td>yaklaşık 1,7 saat</td><td><b>11–15 saat</b></td></tr></table>
+<p class="m">Kare süreleri ölçüm, alttaki iki satır onlardan hesap. Tek render içindir: düzeltme turları ve sahnelerin kurulması dahil değil. Mac'in diski de %91 dolu, 18 GB boş. Masaüstünün ne kadar hızlı olacağını aynı sahneyi orada çalıştırınca söyleyebilirim.</p>
+<h3 style="margin:24px 0 8px">Masaüstünü ayarlarsan bana gerekenler</h3><ul><li>Ekran kartının modeli ve işletim sistemi</li><li>Tailscale kurulu ve seninle aynı hesapta, bilgisayar açık ve uykuya geçmiyor</li><li>SSH açık (Mac'te kurduğumuz gibi)</li><li>50 GB kadar boş alan. Blender'ı ben kurarım, ücretsiz</li></ul></section>
+
+<section><h2>Senden üç karar</h2>
+<div class="q"><h3>1. Scriptler bu haliyle tamam mı?</h3><p>Önerim evet, turuncu işaretli değişikliklerle.</p></div>
+<div class="q"><h3>2. İnsan görünsün mü?</h3><p>Önerim ilk pilotta hayır. Yorgan, boşluk ve saat hikâyeyi taşıyor, izleyen de kendini koyabiliyor. İnsan istersen hazır model ararız. Ücretliyse önce fiyatını getiririm.</p></div>
+<div class="q"><h3>3. Masaüstünü bağlayacak mısın?</h3><p>Acelesi yok. 5 saniyelik parçayı Mac'te yaparım, masaüstü tam videolara yetişsin.</p></div>
+<p class="m" style="margin-top:14px">Yayından önce: içeriği onaylayacak uzman hâlâ yok. Sentetik ses kullanırsak Instagram'da yapay zeka etiketi de gerekecek.</p></section>
+</main><script>
+const D={"w": {"hooks": [["Birinin hikâyesi", "I told my husband I was tired. He said “okay” to the ceiling.", "“I'm tired.” “Okay,” he told the ceiling.", "wide", 1], ["Yaşanmış an", "Eleven p.m. He moves closer. I say I'm tired. Again.", "11 p.m. He moves closer. “I'm tired.” Again.", "clock", 1], ["Beklenti ve gerçek", "I thought saying “not tonight” was the hard part. It's the silence after.", "The hard part isn't “not tonight”. It's the silence after.", "gap", 1]], "beats": [["The part I leave out: I haven't wanted sex in weeks, and it isn't him.", "It isn't him.", "gap", "Yorganın ortasındaki boşluğa yaklaşıyoruz.", 1], ["So last night I said it. “Not tonight. It's not you. Can I put my cold feet on you?”", "“Not tonight. It's not you.”", "wide", "Yorganın altında bir taraf ötekine doğru kayıyor. Bu hareket henüz yok.", 0], ["He laughed. He'd thought it was him. I'd thought he was angry. We'd both been wrong for weeks.", "Him: “It's me.” Me: “He's angry.”", "gap", "Boşluk kapanıyor. Bu hareket henüz yok.", 0], ["But that's just us. In a study of 98 Canadian couples, on days a “no” came with more reassurance, the person hearing it felt better about the relationship.", "98 couples, Canada. A link, not proof.", "", "98 küçük yatak, bazılarının lambası yanıyor. Sahne fikri, henüz yok.", 0, "Researchers followed 98 Canadian couples. On days a “no” came…"], ["You never owe anyone a yes. But if it isn't them, say so.", "If it isn't them, say so.", "wide", "Geniş plan, lamba açık.", 1], ["Send this to the one who warms your cold feet.", "Send this to your foot warmer.", "clock", "Lamba sönüyor, saat kalıyor. Işık değişimi henüz yok.", 0]]}, "m": {"hooks": [["Birinin hikâyesi", "My wife said “I'm tired.” I heard something she never said.", "She said: “I'm tired.” I heard: “I don't want you.”", "wide", 1], ["Yaşanmış an", "Eleven p.m. I move closer. She says she's tired. Again.", "11 p.m. I move closer. “I'm tired.” Again.", "clock", 1], ["Beklenti ve gerçek", "I thought hearing “not tonight” was the hard part. It's guessing why.", "The hard part isn't “not tonight”. It's guessing why.", "gap", 1]], "beats": [["She hasn't wanted sex in weeks. I took every no to mean “it's me.”", "“It's me.”", "gap", "Yorganın ortasındaki boşluğa yaklaşıyoruz.", 1, "I was sure it was me."], ["So last night I tried a different answer. “Okay. Love you. Bring your cold feet over.”", "“Okay. Love you.”", "wide", "Yorganın kenarı kalkıyor, yer açılıyor. Bu hareket henüz yok.", 0], ["She laughed. Every time I'd moved over to give her room, she'd thought I was angry.", "Me: giving her room. Her: “He's angry.”", "gap", "Boşluk önce açılıyor, sonra kapanıyor. Bu hareket henüz yok.", 0], ["In a British survey from over a decade ago, even among women happy in their relationship, almost one in three had gone months without interest in sex.", "Britain, 2010–2012. Happy in their relationship: 31.5% of women, 12.6% of men.", "", "Üç pencereden birinin ışığı farklı. Sahne fikri, henüz yok.", 0], ["A no is still a no. It just isn't always about you.", "A no is still a no.", "wide", "Geniş plan, lamba açık.", 1], ["Send this to the one with the cold feet.", "Send this to the one with the cold feet.", "clock", "Lamba sönüyor, saat kalıyor. Işık değişimi henüz yok.", 0]]}};let w="w",h=0,i=0;const $=x=>document.getElementById(x);
+function seq(){const k=D[w].hooks[h];return [[k[1],k[2],k[3],k[3]=="clock"?"Saat 11:00, arkada yatak.":k[3]=="gap"?"İki beden arasındaki boşluk.":"Geniş plan, oda sessiz.",k[4]],...D[w].beats]}
+function draw(){const s=seq(),b=s[i];document.querySelectorAll("#who button").forEach(e=>e.setAttribute("aria-pressed",e.dataset.w==w));
+$("hk").replaceChildren(...D[w].hooks.map((k,n)=>{const e=document.createElement("button");e.textContent=k[0];e.setAttribute("aria-pressed",n==h);e.onclick=()=>{h=n;i=0;draw()};return e}));
+$("ls").replaceChildren(...s.map((l,n)=>{const e=document.createElement("button");e.className="ln";e.setAttribute("aria-current",n==i);e.textContent=l[0];if(l[5]){const c=document.createElement("small");c.className="c";c.textContent="Değişiklik önerisi. Eskisi: "+l[5];e.append(c)}e.onclick=()=>{i=n;draw()};return e}));
+$("im").style.visibility=b[2]?"visible":"hidden";if(b[2])$("im").src="img/"+b[2]+".jpg";$("cap").textContent=b[1];$("tag").textContent=b[3];$("pv").disabled=i==0;$("nx").disabled=i==s.length-1}
+document.querySelectorAll("#who button").forEach(e=>e.onclick=()=>{w=e.dataset.w;i=0;draw()});$("pv").onclick=()=>{if(i)i--;draw()};$("nx").onclick=()=>{if(i<6)i++;draw()};draw();
+</script></body></html>
